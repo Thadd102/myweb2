@@ -1,0 +1,57 @@
+.amaka a img {
+    height: 40px;
+}
+
+.judge img {
+    height: 450px;
+}
+
+.login {
+    border: 1px solid white !important;
+    padding: 7px 30px !important;
+    border-radius: 25px;
+
+}
+
+.login:hover {
+    border: 1px solid white !important;
+    padding: 7px 30px !important;
+    border-radius: 25px;
+    background-color: yellowgreen;
+}
+
+span{
+    width: 100%;
+    height: auto;
+    float: left;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 25px;
+    font-weight: bolder;
+    color: green;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: -1px 1px 1px black;
+}
+
+.ude ul{
+    list-style: none;
+    padding-left: 0;
+}
+
+.ude ul li{
+    padding: 3px 0;
+}
+
+.ude a{
+    border: 1px solid green;
+    padding: 8px 25px;
+    color: green;
+    margin-top: 40px;
+}
+.ude a:hover{
+    border: 1px solid green;
+    padding: 8px 25px;
+    color: white;
+    margin-top: 40px;
+    background-color: gray v;
+}
